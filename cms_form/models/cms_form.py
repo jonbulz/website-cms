@@ -196,7 +196,7 @@ class CMSForm(models.AbstractModel):
                 # err message can be something like
                 # u'Error while validating constraint\n
                 #    \nEnd Date cannot be set before Start Date.\nNone'
-                errors_message["_validation"] = "<br />".join(
+                errors_message["_validation"] = "\n".join(
                     [
                         x
                         for x in err.args[0].replace("None", "").split("\n")
